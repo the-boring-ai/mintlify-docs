@@ -1,3 +1,5 @@
+> **Current source authority:** Cloudflare Artifacts `bily/mintlify-docs`. Commit and review source there. GitHub is a downstream mirror. The dated publisher observations below describe an existing external publication integration, not permission to develop on GitHub, dispatch Actions, reinstall an app, or redo the source migration. Reverify the current publisher and exact Artifacts commit before publishing.
+
 # Deploy Bily documentation
 
 ## Verified source linkage

@@ -1,3 +1,9 @@
+<!-- bily-artifacts-source-policy:start -->
+> **Source of truth: Cloudflare Artifacts.** This GitHub repository is a downstream backup mirror.
+> Clone and push using `https://5c607dfb7e9c7662ae6f4f021bc4d6a6.artifacts.cloudflare.net/git/bily/mintlify-docs.git`.
+> Development, CI, and releases follow [AGENTS.md](AGENTS.md) and the existing Cloudflare publisher. GitHub Actions are disabled.
+<!-- bily-artifacts-source-policy:end -->
+
 # Bily JavaScript SDK documentation
 
 This repository contains the public documentation for the Bily browser script and `@bilyai/js`.
@@ -53,4 +59,3 @@ release, and live verification. Do not install a replacement integration.
 - Treat the initial page view as automatic. Let the browser script track supported client-side navigation automatically; do not duplicate it with manual page-view calls.
 - Keep implementation providers and private infrastructure out of public content.
 - Never include credentials, private tokens, or customer data in examples.
-
