@@ -1,15 +1,11 @@
 <!-- bily-artifacts-source-policy:start -->
+
 ## Canonical source and release workflow
 
-Cloudflare Artifacts is the source of truth for this repository. The migration is complete.
+Use [Cloudflare Artifacts](https://5c607dfb7e9c7662ae6f4f021bc4d6a6.artifacts.cloudflare.net/git/bily/mintlify-docs.git) as Git origin with scoped Cloudflare CLI credentials. Use the existing Cloudflare review, build, and release workflow. Follow release approvals and verify the live deployment.
 
-- Canonical Git: `https://5c607dfb7e9c7662ae6f4f021bc4d6a6.artifacts.cloudflare.net/git/bily/mintlify-docs.git`. Use this as `origin` for clone, fetch, branches, commits, and push.
-- GitHub is a downstream backup mirror. Source changes, review, CI, and releases belong to the canonical Artifacts graph and the existing Cloudflare Build/publisher. GitHub pull requests, Actions, checks, and release uploads are not the Bily development or release path.
-- Preserve existing release guards, approval requirements, secrets, customer-facing GitHub integrations, and unpublished work. Read the repository's current release instructions before publishing; a source push or passing CI is not proof of a live release.
-- Historical GitHub workflows are retained only as inert fixtures under `.cloudflare/retired-github-workflows/`. They are not automation to enable or dispatch. Keep the GitHub backup mirror available, unarchived, and with Actions disabled.
-- Artifacts history begins on November 3, 2025. Never reset Artifacts from GitHub backup refs or replay the completed migration. Use the official Cloudflare CLI for scoped Git credentials; never store tokens in source or remotes.
+Keep GitHub as a downstream backup with Actions disabled. Preserve Artifacts history and keep retired workflow definitions under `.cloudflare/retired-github-workflows`.
 
-This policy governs repository hosting and release instructions in older documentation below.
 <!-- bily-artifacts-source-policy:end -->
 
 # Bily documentation
